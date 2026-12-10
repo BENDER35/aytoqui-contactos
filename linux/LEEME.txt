@@ -1,0 +1,41 @@
+# aytoqui Contactos — Linux / macOS
+
+## Requisitos
+Java 17 o superior. Comprueba con:
+
+```bash
+java -version
+```
+
+Si no lo tienes:
+- Debian/Ubuntu: `sudo apt install openjdk-17-jre`
+- Fedora: `sudo dnf install java-17-openjdk`
+- macOS (Homebrew): `brew install openjdk@17`
+
+## Uso rápido
+```bash
+./aytoqui --help
+./aytoqui search sac
+./aytoqui search cultura --district Norte
+./aytoqui people --party PSOE
+./aytoqui show policia-central
+./aytoqui list --category Seguridad --json
+```
+
+Si el lanzador no tiene permisos de ejecución:
+```bash
+chmod +x aytoqui
+```
+
+También puedes ejecutar directamente el JAR:
+```bash
+java -jar aytoquiContactos.jar search sac
+```
+
+## Datos
+Los datos oficiales van incrustados en el JAR. Para actualizarlos sin
+recompilar, descarga los CSV actualizados y usa:
+
+```bash
+./aytoqui list --data-dir ./data
+```
